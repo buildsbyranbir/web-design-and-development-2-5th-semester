@@ -1,0 +1,239 @@
+/* ডিফল্ট মার্জিন ঠিক করা */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f2f5;
+}
+
+/* Header স্টাইল */
+.hero-section {
+    /* linear-gradient ব্যবহার করে ইমেজের ওপর একটি কালচে আবরণ (Dark Overlay) দেওয়া হয়েছে, যাতে সাদা লেখাগুলো স্পষ্ট বোঝা যায় */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('cover-photo.jpg');
+    background-size: cover; /* ইমেজটি যেন পুরো হেডার জুড়ে থাকে */
+    background-position: center; /* ইমেজের মূল অংশ যেন মাঝখানে থাকে */
+    height: 400px; /* হেডারের উচ্চতা */
+    
+    /* ভেতরের টেক্সট এবং বাটনকে ঠিক মাঝখানে আনার জন্য Flexbox */
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* ভেতরের কন্টেন্ট ডিজাইন */
+.hero-content {
+    max-width: 800px; /* লেখাগুলো যেন বেশি ছড়িয়ে না যায় */
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+    color: #ecf0f1;
+}
+
+/* 'আরও জানুন' বাটন ডিজাইন */
+.hero-btn {
+    background-color: #1abc9c;
+    color: white;
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px; /* বাটনের কোণা গোল করার জন্য */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* বাটনে হোভার ইফেক্ট */
+.hero-btn:hover {
+    background-color: #16a085;
+    transform: scale(1.05); /* মাউস নিলে বাটনটি সামান্য বড় হবে */
+}
+
+/* Navigation স্টাইল */
+nav {
+    background: #34495e;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    display: block;
+}
+
+nav ul li a:hover {
+    background: #1abc9c;
+}
+
+/* Layout ডিজাইন */
+.container {
+    display: flex;
+    max-width: 1000px;
+    margin: 30px auto;
+    gap: 25px;
+    padding: 0 15px;
+}
+
+.content {
+    flex: 3;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+    flex: 1;
+    background: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.dept-wrapper {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #333;
+}
+
+/* মূল নিপােটদমন্ট কদন্টই ার */
+.dept-container {
+    max-width: 1000px;
+    /* আপ ার নরদকাদয়স্ট অ ুযায়ী */
+    margin: 0 auto;
+    /* মাঝখাদ রাখার ি য */
+    display: flex;
+    gap: 20px;
+    /* কািটগুদলার মাদঝর েূরত্ব */
+    padding: 0 15px;
+}
+
+/* প্রনতষ্টে নিপােটদমন্ট কািট*/
+.dept-card {
+    flex: 1;
+    /* ৪ষ্টে কািটসমা িায়গা ন দি */
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    /* সি পনরিতটদ র ি য ৩ টসদকন্ড সময় ন দি */
+    cursor: pointer;
+    border: 1px solid #eee;
+}
+
+/* কািটটহাভার অযান দমশ (উপদর উদে আসা) */
+.dept-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(66, 4, 238, 0.2);
+}
+
+/* ইদমি িক্স ও িমু অযান দমশ */
+.card-image {
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* টহাভার করদল ইদমি িমু হদি */
+.dept-card:hover .card-image img {
+    transform: scale(1.25);
+}
+
+/* টেক্সে নিিাই ও ইদেক্ট */
+.card-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-info h3 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+.card-info p {
+    font-size: 14px;
+    color: #7f8c8d;
+}
+
+/* টহাভার করদল োইদেদলর রঙ পনরিতট ও টলোর টেনসিং */
+.dept-card:hover .card-info h3 {
+    color: #e67e22;
+    letter-spacing: 1px;
+}
+
+/* ট াে জিদ র ি য টরসপ নসভ (টমািাইল নভউ) */
+@media (max-width: 768px) {
+    .dept-container {
+        flex-direction: column;
+        /* টমািাইদল কািটগুদলা এদকর ন দে এক আসদি */
+    }
+}
+
+/* রিঅ্যাকশন সেকশন স্টাইল */
+.reaction-area {
+    margin: 20px auto;
+    max-width: 1000px;
+    background: #fff;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* বাটন স্টাইল */
+button {
+    background: #1abc9c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+
+/* Footer স্টাইল */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

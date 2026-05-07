@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>কম্পিউটার প্রযুক্তি শিক্ষা</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1>ঠাকুরগাঁও পলিটেকনিক ইনস্টিটিউট</h1>
+            <p>দক্ষ জনশক্তি ও স্মার্ট ক্যারিয়ার গড়ার বিশ্বস্ত প্রতিষ্ঠান। আধুনিক ল্যাব ও অভিজ্ঞ শিক্ষক মণ্ডলীর
+                তত্ত্বাবধানে কারিগরি শিক্ষায় যুক্ত হোন।</p>
+            <button class="hero-btn" onclick="alert('ভর্তি এবং অন্যান্য তথ্যের জন্য অফিসে যোগাযোগ করুন।')">আরও
+                জানুন</button>
+        </div>
+    </header>
+
+
+    <nav>
+        <ul>
+            <li><a href="#">হোম</a></li>
+            <li><a href="#">হার্ডওয়্যার</a></li>
+            <li><a href="#">সফটওয়্যার</a></li>
+            <li><a href="#">যোগাযোগ</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <main class="content">
+            <h2>কম্পিউটার প্রযুক্তির মৌলিক ধারণা</h2>
+            <p>কম্পিউটার প্রযুক্তি হলো আধুনিক বিশ্বের চালিকাশক্তি। এটি কেবল হার্ডওয়্যার এবং সফটওয়্যারের সংমিশ্রণ নয়, বরং
+                তথ্য আদান-প্রদান এবং সমস্যা সমাধানের একটি শক্তিশালী মাধ্যম।</p>
+
+            <h3>কেন আমরা প্রযুক্তি শিখবো?</h3>
+            <p>বর্তমান যুগে কর্মসংস্থান থেকে শুরু করে দৈনন্দিন যোগাযোগ—সবকিছুই প্রযুক্তিনির্ভর।</p>
+
+            <button id="msgButton">আরও জানুন</button>
+        </main>
+
+        <aside class="sidebar">
+            <h3>প্রযুক্তি নোট</h3>
+            <ul>
+                <li><strong>AI:</strong> কৃত্রিম বুদ্ধিমত্তা</li>
+                <li><strong>Cloud:</strong> অনলাইন স্টোরেজ</li>
+                <li><strong>Coding:</strong> প্রোগ্রামিং ভাষা</li>
+            </ul>
+        </aside>
+    </div>
+
+    <section class="dept-wrapper">
+        <h2 class="section-title">আমাদের টেকদ ালজি সমূহ</h2>
+
+        <div class="dept-container">
+            <div class="dept-card">
+                <div class="card-image">
+                    <img src="computer.jpg" alt="Computer">
+                </div>
+                <div class="card-info">
+                    <h3>Computer</h3>
+                    <p>আধুন ক নিদের নিজিোল সমাধা </p>
+                </div>
+            </div>
+
+            <div class="dept-card">
+                <div class="card-image">
+                    <img src="food.jpg" alt="Food">
+                </div>
+                <div class="card-info">
+                    <h3>Food</h3>
+                    <p>পুষ্টি ও খােয প্রজিয়াকরণ</p>
+                </div>
+            </div>
+
+            <div class="dept-card">
+                <div class="card-image">
+                    <img src="rac.jpg" alt="RAC">
+                </div>
+                <div class="card-info">
+                    <h3>RAC</h3>
+                    <p>শীতাতপ ন য়ন্ত্রণ প্রযুজি</p>
+                </div>
+            </div>
+
+            <div class="dept-card">
+                <div class="card-image">
+                    <img src="mechatronics.jpg" alt="Mechatronics">
+                </div>
+                <div class="card-info">
+                    <h3>Mechatronics</h3>
+                    <p>টরািষ্টেক্স ও অদোদমশ </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="reaction-area">
+        <h3>ইনস্টিটিউট সম্পর্কে আপনার মতামত দিন</h3>
+        <input type="text" id="studentOpinion" placeholder="আপনার মন্তব্য লিখুন...">
+        <button onclick="submitOpinion()">জমা দিন</button>
+        <div id="displayOpinion"></div>
+    </section>
+
+    <footer>
+        <p>&copy; ২০২৬ কম্পিউটার শিক্ষা বিভাগ। সর্বস্বত্ব সংরক্ষিত।</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
