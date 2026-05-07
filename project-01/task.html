@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="task-input">
+    <button id="add-list">Add item</button>
+
+    <ul id="list"></ul>
+
+
+    <script>
+        let routine = ['wake up ', 'work out', 'programming', 'web programming'];
+        let btnList = document.getElementById('add-list');
+
+        let listContainer = document.getElementById('list');
+        btnList.addEventListener('click', function () {
+            let newTask = document.getElementById('task-input').value;
+            console.log(newTask);
+            if (newTask != "") {
+                routine.push(newTask);
+                let listCreate2 = document.createElement("li");
+                listCreate2.innerHTML = newTask;
+                listContainer.appendChild(listCreate2);
+            }
+            console.log(routine);
+        });
+
+
+
+        //let listContainer = document.getElementById('list');
+        routine.forEach(function (item) {
+            let listCreate = document.createElement("li");
+            listCreate.innerHTML = item;
+            listContainer.appendChild(listCreate);
+
+        });
+
+    </script>
+</body>
+
+</html>

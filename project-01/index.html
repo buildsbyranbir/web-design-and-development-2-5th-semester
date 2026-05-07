@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>সংখ্যা খোঁজার খেলা (১-১০)</h3>
+    <input type="number" id="guess-input" placeholder="সংখ্যা লিখুন">
+    <button id="check-btn">চেক করুন</button>
+
+    <p id="message">আপনার ভাগ্য পরীক্ষা করুন!</p>
+    <p id="count">Attempts: 0</p>
+
+
+    <script>
+        // ১ থেকে ১০ এর মধ্যে একটি র‍্যান্ডম সংখ্যা তৈরি করা
+        const secretNumber = Math.floor(Math.random() * 10) + 1;
+
+        // প্লেয়ার কতবার চেষ্টা করল তা জমানোর জন্য ভেরিয়েবল
+        let attempts = 0;
+
+        console.log("Secret Number is: " + secretNumber); // টেস্ট করার জন্য
+
+        // মেসেজ দেখানোর জন্য একটি প্যারাগ্রাফ বা ডিভ সিলেক্ট করা
+        const displayMessage = document.getElementById("message");
+        const attemptCount = document.getElementById("count");
+
+        function checkGuess() {
+            // ইনপুট বক্স থেকে প্লেয়ারের দেওয়া সংখ্যাটি নেয়া
+            let playerGuess = document.getElementById("guess-input").value;
+
+            attempts = attempts + 1; // প্রতি ক্লিকে চেষ্টা এক ধাপ বাড়বে
+            attemptCount.innerText = "Attempts: " + attempts;
+
+            // সংখ্যা চেক করার লজিক (সরল তুলনা)
+            if (playerGuess == secretNumber) {
+                displayMessage.innerText = "অভিনন্দন! আপনি সঠিক সংখ্যাটি ধরেছেন।";
+                displayMessage.style.color = "green";
+                displayMessage.style.backgroundColor = "#e3f3f3";
+            } else {
+                displayMessage.innerText = "ভুল উত্তর! আবার চেষ্টা করুন।";
+                displayMessage.style.color = "red";
+                displayMessage.style.backgroundColor = "#e3f3f3";
+            }
+        }
+
+        const checkBtn = document.getElementById("check-btn");
+
+        // ক্লিক ইভেন্ট লিসেনার যোগ করা
+        checkBtn.addEventListener("click", checkGuess);
+    </script>
+</body>
+
+</html>
